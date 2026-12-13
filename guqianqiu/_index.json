@@ -1,0 +1,96 @@
+{
+  "character": "顾千秋",
+  "card": "武侠：养成系男主？",
+  "repoHint": "立绘图床目录",
+  "note": "按年龄顺序编号；世界书里用 <Portrait>guqianqiu/NN.webp</Portrait> 引用",
+  "portraits": [
+    {
+      "id": "01",
+      "file": "01.webp",
+      "stage": "幼年",
+      "title": "幼年·灶火旁",
+      "scene": "灰褐粗布短打、碎发扎小髻，蹲在灶火边上干活，脸上蹭着灰，眼神倔强（约六七岁）",
+      "url": "https://cdn.jsdelivr.net/gh/happyxvad/queai-jiejie-cg@main/guqianqiu/01.webp"
+    },
+    {
+      "id": "02",
+      "file": "02.webp",
+      "stage": "幼年",
+      "title": "幼年·练功",
+      "scene": "黑色紧身短打、手握木剑扎着马步，日光下满头汗（约七八岁）",
+      "url": "https://cdn.jsdelivr.net/gh/happyxvad/queai-jiejie-cg@main/guqianqiu/02.webp"
+    },
+    {
+      "id": "03",
+      "file": "03.webp",
+      "stage": "孩童",
+      "title": "孩童·雨中持棍",
+      "scene": "破旧麻衣、草绳束腰，攥着木棍站在雨里，脸颊沾泥却不肯低头（约十岁上下）",
+      "url": "https://cdn.jsdelivr.net/gh/happyxvad/queai-jiejie-cg@main/guqianqiu/03.webp"
+    },
+    {
+      "id": "04",
+      "file": "04.webp",
+      "stage": "少年期",
+      "title": "少年·江湖客",
+      "scene": "玄色劲装、背长刀，立在屋脊之上俯身下望，衣袂与发带翻飞（约十六七岁）",
+      "url": "https://cdn.jsdelivr.net/gh/happyxvad/queai-jiejie-cg@main/guqianqiu/04.webp"
+    },
+    {
+      "id": "05",
+      "file": "05.webp",
+      "stage": "少年期",
+      "title": "少年·谋士",
+      "scene": "灰青长衫、手边摊着竹简，坐在棋枰前抬眸浅笑，从容算计（约十六七岁）",
+      "url": "https://cdn.jsdelivr.net/gh/happyxvad/queai-jiejie-cg@main/guqianqiu/05.webp"
+    },
+    {
+      "id": "06",
+      "file": "06.webp",
+      "stage": "少年期",
+      "title": "少年·将军",
+      "scene": "赤红衣袍配黑甲肩铠，按着剑立在沙场上，眉眼凌厉带血性（约十七八岁）",
+      "url": "https://cdn.jsdelivr.net/gh/happyxvad/queai-jiejie-cg@main/guqianqiu/06.webp"
+    },
+    {
+      "id": "07",
+      "file": "07.webp",
+      "stage": "少年期",
+      "title": "少年·朝廷官",
+      "scene": "紫色官袍、玉带束腰，手持笏板立于宫阶之前，神色沉静（约十八岁）",
+      "url": "https://cdn.jsdelivr.net/gh/happyxvad/queai-jiejie-cg@main/guqianqiu/07.webp"
+    },
+    {
+      "id": "08",
+      "file": "08.webp",
+      "stage": "成年期",
+      "title": "成年·大将军",
+      "scene": "全套黑铁札甲、雪白裘领，按剑立于风雪之中，短须、眼神沉定（二十五岁上下）",
+      "url": "https://cdn.jsdelivr.net/gh/happyxvad/queai-jiejie-cg@main/guqianqiu/08.webp"
+    },
+    {
+      "id": "09",
+      "file": "09.webp",
+      "stage": "成年期",
+      "title": "成年·谋士",
+      "scene": "墨色宽袖长袍、指尖按着玉盘舆图，烛火旁抬眼含笑，气度沉敛",
+      "url": "https://cdn.jsdelivr.net/gh/happyxvad/queai-jiejie-cg@main/guqianqiu/09.webp"
+    },
+    {
+      "id": "10",
+      "file": "10.webp",
+      "stage": "成年期",
+      "title": "成年·朝堂高官",
+      "scene": "紫色官袍、仙鹤补子，玉带垂绦，手持笏板肃立（三十余岁）",
+      "url": "https://cdn.jsdelivr.net/gh/happyxvad/queai-jiejie-cg@main/guqianqiu/10.webp"
+    },
+    {
+      "id": "11",
+      "file": "11.webp",
+      "stage": "成年期",
+      "title": "成年·武林至尊",
+      "scene": "月白广袖长袍、腰悬长剑与青玉剑佩，长发飞扬，眉目睥睨（三十岁上下）",
+      "url": "https://cdn.jsdelivr.net/gh/happyxvad/queai-jiejie-cg@main/guqianqiu/11.webp"
+    }
+  ]
+}
